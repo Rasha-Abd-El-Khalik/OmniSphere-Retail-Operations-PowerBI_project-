@@ -33,10 +33,10 @@ OmniSphere Retail Operations(PowerBI_project)/
 │   ├── raw_products_data-csv-(working-link).csv
 │   ├── raw_sales_data-csv-(working-link).csv
 │   └── raw_stores_data-csv-(working-link).csv
-├── docs/
+├── Docs/
 │   ├── Retail_Data_Architecture_Doc.pdf
 │   └── Retail_Dashboard_Export.pdf
-└── dashboard/
+└── Dashboard/
     └── Retail_Operations_Dashboard.pbix
 ```
 
