@@ -1,0 +1,309 @@
+CustomerID,CustomerName,Email,Country
+CUST-1218,Aisha Mansour,aisha.mansour4@mail.com,France
+CUST-1037,Fatima Khan,fatima.khan95@mail.com,Germany
+CUST-1169,Sara Dubois,sara.dubois48@mail.com,Germany
+CUST-1121,Daniel Rossi,daniel.rossi1@mail.com,Saudi Arabia
+CUST-1134,Emma Mansour,emma.mansour40@mail.com,France
+CUST-1276,Chen Saleh,chen.saleh93@mail.com,France
+CUST-1124,Fatima Kim,fatima.kim7@mail.com,United Arab Emirates
+CUST-1022,Ahmed Hassan,ahmed.hassan4@mail.com,Egypt
+CUST-1213,Ahmed Youssef,ahmed.youssef62@mail.com,Australia
+CUST-1167,Mateo Farouk,mateo.farouk90@mail.com,Germany
+CUST-1153,Rania Ali,rania.ali91@mail.com,Canada
+CUST-1230,Noah Youssef,noah.youssef17@mail.com,Spain
+CUST-1135,Daniel Lopez,daniel.lopez79@mail.com,Japan
+CUST-1199,Sara Saleh,sara.saleh28@mail.com,United States
+CUST-1013,Yuki Farouk,yuki.farouk73@mail.com,United Arab Emirates
+CUST-1255,Ahmed Youssef,ahmed.youssef41@mail.com,Germany
+CUST-1256,Daniel Saleh,daniel.saleh98@mail.com,United Kingdom
+CUST-1069,Mona Garcia,mona.garcia41@mail.com,Germany
+CUST-1020,Rania Rossi,rania.rossi41@mail.com,India
+CUST-1054,Lucas Kim,lucas.kim98@mail.com,Spain
+CUST-1280,Chen Smith,chen.smith64@mail.com,Egypt
+CUST-1097,Leo Smith,leo.smith55@mail.com,Canada
+CUST-1117,Daniel Saleh,daniel.saleh42@mail.com,Spain
+CUST-1232,Aisha Muller,aisha.muller53@mail.com,Germany
+CUST-1132,Mona Garcia,mona.garcia60@mail.com,Japan
+CUST-1291,Yuki Brown,yuki.brown58@mail.com,India
+CUST-1049,Noah Ali,noah.ali71@mail.com,Germany
+CUST-1243,Mona Mansour,mona.mansour62@mail.com,Saudi Arabia
+CUST-1158,Ahmed Saleh,ahmed.saleh41@mail.com,Saudi Arabia
+CUST-1075,Mona Rossi,mona.rossi42@mail.com,Egypt
+CUST-1245,Fatima Wilson,fatima.wilson80@mail.com,Spain
+CUST-1141,Layla Wilson,layla.wilson23@mail.com,Germany
+CUST-1190,Aisha Mansour,aisha.mansour46@mail.com,Egypt
+CUST-1076,Layla Dubois,layla.dubois37@mail.com,United Arab Emirates
+CUST-1086,Ahmed Kim,ahmed.kim94@mail.com,Saudi Arabia
+CUST-1263,Sara Rossi,sara.rossi87@mail.com,United States
+CUST-1196,Emma Dubois,emma.dubois80@mail.com,United Arab Emirates
+CUST-1242,Chen Kim,chen.kim34@mail.com,Egypt
+CUST-1040,Layla Farouk,layla.farouk94@mail.com,Canada
+CUST-1254,Ahmed Mansour,ahmed.mansour44@mail.com,Spain
+CUST-1048,Fatima Kim,fatima.kim60@mail.com,Japan
+CUST-1125,Mona Khan,mona.khan83@mail.com,Saudi Arabia
+CUST-1294,Omar Tanaka,omar.tanaka65@mail.com,Australia
+CUST-1060,Lucas Dubois,lucas.dubois24@mail.com,Japan
+CUST-1009,Sara Muller,sara.muller98@mail.com,Germany
+CUST-1061,Noah Kim,noah.kim2@mail.com,Australia
+CUST-1156,Aisha Saleh,aisha.saleh79@mail.com,Canada
+CUST-1181,Rania Dubois,rania.dubois83@mail.com,Saudi Arabia
+CUST-1099,Daniel Mansour,daniel.mansour60@mail.com,Saudi Arabia
+CUST-1002,Yuki Ibrahim,yuki.ibrahim71@mail.com,Australia
+CUST-1146,Aisha Garcia,aisha.garcia26@mail.com,France
+CUST-1178,Ahmed Ali,ahmed.ali49@mail.com,Australia
+CUST-1269,Emma Youssef,emma.youssef8@mail.com,Japan
+CUST-1126,Daniel Ali,daniel.ali98@mail.com,Canada
+CUST-1264,Ahmed Martin,ahmed.martin25@mail.com,Canada
+CUST-1046,Lucas Nasser,lucas.nasser97@mail.com,Spain
+CUST-1003,Omar Tanaka,omar.tanaka15@mail.com,Spain
+CUST-1273,Emma Hassan,emma.hassan73@mail.com,Japan
+CUST-1298,Mona Dubois,mona.dubois49@mail.com,Spain
+CUST-1211,Rania Farouk,rania.farouk34@mail.com,Australia
+CUST-1127,Mateo Ibrahim,mateo.ibrahim48@mail.com,United States
+CUST-1274,Mona Hassan,mona.hassan75@mail.com,Australia
+CUST-1112,Hana Saleh,hana.saleh27@mail.com,France
+CUST-1072,Fatima Ibrahim,fatima.ibrahim83@mail.com,Spain
+CUST-1089,Liam Saleh,liam.saleh99@mail.com,Egypt
+CUST-1151,Karim Mansour,karim.mansour94@mail.com,Saudi Arabia
+CUST-1004,Nour Saleh,nour.saleh37@mail.com,Spain
+CUST-1188,Layla Mansour,layla.mansour22@mail.com,Spain
+CUST-1246,Noah Dubois,noah.dubois19@mail.com,Egypt
+CUST-1088,Fatima Garcia,fatima.garcia12@mail.com,Germany
+CUST-1017,Mateo Tanaka,mateo.tanaka86@mail.com,Germany
+CUST-1164,Mateo Ali,mateo.ali12@mail.com,India
+CUST-1200,Mateo Dubois,mateo.dubois21@mail.com,United Kingdom
+CUST-1086,Ahmed Kim,ahmed.kim94@mail.com,Saudi Arabia
+CUST-1014,Daniel Dubois,daniel.dubois34@mail.com,United Kingdom
+CUST-1221,Karim Mansour,karim.mansour92@mail.com,Saudi Arabia
+CUST-1006,Layla Dubois,layla.dubois2@mail.com,Germany
+CUST-1244,Noah Hassan,noah.hassan45@mail.com,Australia
+CUST-1205,Chen Farouk,chen.farouk77@mail.com,Egypt
+CUST-1183,Rania Tanaka,rania.tanaka45@mail.com,Saudi Arabia
+CUST-1225,Mona Saleh,mona.saleh34@mail.com,India
+CUST-1025,Aisha Dubois,aisha.dubois27@mail.com,Egypt
+CUST-1152,Layla Smith,layla.smith68@mail.com,Saudi Arabia
+CUST-1173,Ahmed Garcia,ahmed.garcia2@mail.com,Canada
+CUST-1222,Rania Nasser,rania.nasser94@mail.com,Spain
+CUST-1259,Ahmed Nasser,ahmed.nasser62@mail.com,Egypt
+CUST-1223,Lucas Smith,lucas.smith32@mail.com,Canada
+CUST-1170,Ahmed Mansour,ahmed.mansour68@mail.com,United States
+CUST-1110,Mateo Khan,mateo.khan78@mail.com,United Arab Emirates
+CUST-1285,Liam Martin,liam.martin17@mail.com,India
+CUST-1295,Chen Smith,chen.smith25@mail.com,Spain
+CUST-1050,Leo Lopez,leo.lopez54@mail.com,Spain
+CUST-1299,Mateo Tanaka,mateo.tanaka51@mail.com,Japan
+CUST-1100,Noah Youssef,noah.youssef82@mail.com,United Kingdom
+CUST-1172,Aisha Dubois,aisha.dubois34@mail.com,United States
+CUST-1032,Layla Ali,layla.ali91@mail.com,Australia
+CUST-1197,Layla Ali,layla.ali61@mail.com,United Arab Emirates
+CUST-1175,Fatima Dubois,fatima.dubois23@mail.com,Germany
+CUST-1228,Mateo Wilson,mateo.wilson60@mail.com,Canada
+CUST-1224,Layla Hassan,layla.hassan27@mail.com,Canada
+CUST-1237,Liam Khan,liam.khan47@mail.com,India
+CUST-1123,Yuki Youssef,yuki.youssef90@mail.com,Spain
+CUST-1207,Hana Mansour,hana.mansour31@mail.com,Spain
+CUST-1268,Aisha Youssef,aisha.youssef67@mail.com,Spain
+CUST-1052,Emma Hassan,emma.hassan75@mail.com,Egypt
+CUST-1093,Emma Ibrahim,emma.ibrahim16@mail.com,France
+CUST-1290,Lucas Ibrahim,lucas.ibrahim65@mail.com,Egypt
+CUST-1215,Daniel Rossi,daniel.rossi19@mail.com,Spain
+CUST-1092,Liam Ali,liam.ali51@mail.com,United States
+CUST-1055,Chen Hassan,chen.hassan35@mail.com,Egypt
+CUST-1159,Rania Khan,rania.khan82@mail.com,Egypt
+CUST-1010,Lucas Rossi,lucas.rossi79@mail.com,Spain
+CUST-1272,Aisha Rossi,aisha.rossi16@mail.com,Germany
+CUST-1148,Sara Farouk,sara.farouk77@mail.com,Australia
+CUST-1027,Leo Nasser,leo.nasser91@mail.com,India
+CUST-1116,Emma Dubois,emma.dubois40@mail.com,United Kingdom
+CUST-1142,Mateo Mansour,mateo.mansour39@mail.com,Canada
+CUST-1289,Omar Garcia,omar.garcia42@mail.com,Germany
+CUST-1249,Nour Muller,nour.muller32@mail.com,Germany
+CUST-1189,Liam Tanaka,liam.tanaka25@mail.com,France
+CUST-1179,Liam Khan,liam.khan10@mail.com,United States
+CUST-1177,Yuki Martin,yuki.martin79@mail.com,India
+CUST-1096,Mona Muller,mona.muller32@mail.com,India
+CUST-1233,Fatima Martin,fatima.martin63@mail.com,France
+CUST-1226,Ahmed Mansour,ahmed.mansour58@mail.com,United States
+CUST-1018,Rania Ali,rania.ali98@mail.com,Australia
+CUST-1171,Liam Martin,liam.martin14@mail.com,Germany
+CUST-1202,Chen Saleh,chen.saleh24@mail.com,United Arab Emirates
+CUST-1229,Sara Garcia,sara.garcia45@mail.com,India
+CUST-1021,Nour Khan,nour.khan96@mail.com,Egypt
+CUST-1174,Omar Wilson,omar.wilson2@mail.com,France
+CUST-1220,Nour Kim,nour.kim30@mail.com,Egypt
+CUST-1045,Liam Brown,liam.brown62@mail.com,Saudi Arabia
+CUST-1007,Daniel Kim,daniel.kim48@mail.com,Egypt
+CUST-1058,Chen Kim,chen.kim75@mail.com,United States
+CUST-1143,Chen Rossi,chen.rossi91@mail.com,Saudi Arabia
+CUST-1187,Ahmed Smith,ahmed.smith21@mail.com,Saudi Arabia
+CUST-1266,Ahmed Lopez,ahmed.lopez12@mail.com,Japan
+CUST-1144,Lucas Muller,lucas.muller35@mail.com,United Kingdom
+CUST-1077,Lucas Ibrahim,lucas.ibrahim94@mail.com,Germany
+CUST-1210,Noah Saleh,noah.saleh88@mail.com,United States
+CUST-1047,Liam Ali,liam.ali83@mail.com,France
+CUST-1064,Karim Hassan,karim.hassan4@mail.com,Japan
+CUST-1133,Leo Martin,leo.martin39@mail.com,Spain
+CUST-1139,Yuki Farouk,yuki.farouk49@mail.com,United States
+CUST-1162,Ahmed Hassan,ahmed.hassan51@mail.com,France
+CUST-1271,Liam Martin,liam.martin32@mail.com,France
+CUST-1115,Emma Tanaka,emma.tanaka83@mail.com,Japan
+CUST-1023,Noah Brown,noah.brown2@mail.com,Egypt
+CUST-1041,Daniel Saleh,daniel.saleh59@mail.com,United States
+CUST-1201,Noah Martin,noah.martin5@mail.com,United Arab Emirates
+CUST-1194,Sara Brown,sara.brown3@mail.com,United Kingdom
+CUST-1085,Mateo Hassan,mateo.hassan5@mail.com,Japan
+CUST-1019,Liam Mansour,liam.mansour94@mail.com,United States
+CUST-1105,Sara Muller,sara.muller27@mail.com,Spain
+CUST-1094,Lucas Rossi,lucas.rossi85@mail.com,United States
+CUST-1209,Emma Lopez,emma.lopez93@mail.com,United Arab Emirates
+CUST-1260,Mateo Tanaka,mateo.tanaka74@mail.com,United States
+CUST-1167,Mateo Farouk,mateo.farouk90@mail.com,Germany
+CUST-1217,Omar Martin,omar.martin30@mail.com,France
+CUST-1039,Hana Lopez,hana.lopez40@mail.com,United Kingdom
+CUST-1277,Mateo Khan,mateo.khan19@mail.com,India
+CUST-1293,Ahmed Khan,ahmed.khan82@mail.com,Spain
+CUST-1136,Mateo Wilson,mateo.wilson32@mail.com,India
+CUST-1080,Chen Saleh,chen.saleh42@mail.com,Japan
+CUST-1198,Ahmed Hassan,ahmed.hassan44@mail.com,Saudi Arabia
+CUST-1137,Sara Mansour,sara.mansour28@mail.com,India
+CUST-1119,Noah Brown,noah.brown23@mail.com,India
+CUST-1035,Aisha Kim,aisha.kim48@mail.com,Japan
+CUST-1286,Aisha Lopez,aisha.lopez43@mail.com,Germany
+CUST-1042,Fatima Hassan,fatima.hassan6@mail.com,Australia
+CUST-1253,Yuki Mansour,yuki.mansour2@mail.com,Canada
+CUST-1281,Leo Khan,leo.khan58@mail.com,Egypt
+CUST-1214,Emma Tanaka,emma.tanaka61@mail.com,Canada
+CUST-1109,Fatima Rossi,fatima.rossi25@mail.com,Saudi Arabia
+CUST-1118,Yuki Garcia,yuki.garcia94@mail.com,United Arab Emirates
+CUST-1140,Liam Dubois,liam.dubois2@mail.com,Spain
+CUST-1241,Noah Kim,noah.kim25@mail.com,Canada
+CUST-1238,Karim Mansour,karim.mansour22@mail.com,United Arab Emirates
+CUST-1107,Daniel Muller,daniel.muller26@mail.com,United States
+CUST-1206,Omar Brown,omar.brown95@mail.com,United States
+CUST-1138,Mateo Lopez,mateo.lopez13@mail.com,France
+CUST-1062,Nour Hassan,nour.hassan26@mail.com,Spain
+CUST-1067,Emma Farouk,emma.farouk93@mail.com,France
+CUST-1275,Hana Garcia,hana.garcia36@mail.com,Egypt
+CUST-1030,Nour Nasser,nour.nasser77@mail.com,France
+CUST-1248,Lucas Brown,lucas.brown62@mail.com,Spain
+CUST-1186,Chen Kim,chen.kim56@mail.com,Japan
+CUST-1063,Noah Kim,noah.kim5@mail.com,Canada
+CUST-1076,Layla Dubois,layla.dubois37@mail.com,United Arab Emirates
+CUST-1082,Rania Kim,rania.kim23@mail.com,Japan
+CUST-1181,Rania Dubois,rania.dubois83@mail.com,Saudi Arabia
+CUST-1130,Lucas Dubois,lucas.dubois71@mail.com,Japan
+CUST-1066,Lucas Saleh,lucas.saleh64@mail.com,Saudi Arabia
+CUST-1087,Noah Garcia,noah.garcia18@mail.com,Spain
+CUST-1113,Rania Muller,rania.muller99@mail.com,Japan
+CUST-1011,Fatima Ali,fatima.ali30@mail.com,United States
+CUST-1065,Liam Lopez,liam.lopez7@mail.com,France
+CUST-1068,Mona Wilson,mona.wilson75@mail.com,Spain
+CUST-1163,Ahmed Brown,ahmed.brown51@mail.com,France
+CUST-1219,Layla Ibrahim,layla.ibrahim32@mail.com,Spain
+CUST-1284,Mateo Ibrahim,mateo.ibrahim74@mail.com,Australia
+CUST-1195,Aisha Lopez,aisha.lopez68@mail.com,Japan
+CUST-1258,Rania Muller,rania.muller76@mail.com,United Kingdom
+CUST-1036,Lucas Nasser,lucas.nasser10@mail.com,France
+CUST-1191,Emma Saleh,emma.saleh30@mail.com,France
+CUST-1251,Sara Nasser,sara.nasser57@mail.com,United States
+CUST-1070,Sara Nasser,sara.nasser44@mail.com,Australia
+CUST-1059,Noah Ali,noah.ali32@mail.com,Australia
+CUST-1098,Omar Garcia,omar.garcia56@mail.com,United States
+CUST-1180,Leo Hassan,leo.hassan94@mail.com,United Arab Emirates
+CUST-1071,Chen Ali,chen.ali7@mail.com,United Kingdom
+CUST-1262,Rania Kim,rania.kim23@mail.com,France
+CUST-1182,Emma Lopez,emma.lopez37@mail.com,United States
+CUST-1005,Aisha Farouk,aisha.farouk76@mail.com,Spain
+CUST-1015,Leo Hassan,leo.hassan82@mail.com,United States
+CUST-1292,Fatima Tanaka,fatima.tanaka33@mail.com,Spain
+CUST-1235,Lucas Wilson,lucas.wilson70@mail.com,Spain
+CUST-1074,Mateo Khan,mateo.khan11@mail.com,Saudi Arabia
+CUST-1051,Rania Nasser,rania.nasser4@mail.com,United Kingdom
+CUST-1231,Ahmed Khan,ahmed.khan2@mail.com,France
+CUST-1103,Mateo Nasser,mateo.nasser21@mail.com,Egypt
+CUST-1057,Lucas Muller,lucas.muller16@mail.com,India
+CUST-1236,Emma Ibrahim,emma.ibrahim15@mail.com,Canada
+CUST-1208,Sara Muller,sara.muller19@mail.com,France
+CUST-1078,Emma Dubois,emma.dubois6@mail.com,Australia
+CUST-1056,Daniel Martin,daniel.martin25@mail.com,Germany
+CUST-1108,Fatima Martin,fatima.martin23@mail.com,United States
+CUST-1244,Noah Hassan,noah.hassan45@mail.com,Australia
+CUST-1096,Mona Muller,mona.muller32@mail.com,India
+CUST-1122,Emma Wilson,emma.wilson61@mail.com,Australia
+CUST-1270,Fatima Farouk,fatima.farouk67@mail.com,India
+CUST-1267,Fatima Ali,fatima.ali25@mail.com,India
+CUST-1083,Karim Lopez,karim.lopez84@mail.com,United Kingdom
+CUST-1161,Liam Ali,liam.ali90@mail.com,United Kingdom
+CUST-1114,Noah Dubois,noah.dubois4@mail.com,United States
+CUST-1111,Emma Youssef,emma.youssef92@mail.com,Germany
+CUST-1160,Karim Tanaka,karim.tanaka48@mail.com,United Arab Emirates
+CUST-1283,Mona Ibrahim,mona.ibrahim29@mail.com,United Kingdom
+CUST-1028,Rania Youssef,rania.youssef6@mail.com,India
+CUST-1147,Karim Nasser,karim.nasser97@mail.com,India
+CUST-1031,Yuki Saleh,yuki.saleh74@mail.com,India
+CUST-1128,Hana Farouk,hana.farouk81@mail.com,Germany
+CUST-1029,Mona Farouk,mona.farouk19@mail.com,Egypt
+CUST-1043,Mateo Tanaka,mateo.tanaka72@mail.com,United Arab Emirates
+CUST-1234,Omar Tanaka,omar.tanaka78@mail.com,United Arab Emirates
+CUST-1150,Emma Khan,emma.khan25@mail.com,Japan
+CUST-1157,Mona Dubois,mona.dubois4@mail.com,Germany
+CUST-1240,Ahmed Saleh,ahmed.saleh19@mail.com,United Kingdom
+CUST-1250,Nour Mansour,nour.mansour3@mail.com,France
+CUST-1261,Nour Ibrahim,nour.ibrahim10@mail.com,United Kingdom
+CUST-1166,Yuki Ali,yuki.ali49@mail.com,Canada
+CUST-1073,Karim Youssef,karim.youssef13@mail.com,United Arab Emirates
+CUST-1296,Ahmed Rossi,ahmed.rossi1@mail.com,United Kingdom
+CUST-1079,Emma Khan,emma.khan85@mail.com,Saudi Arabia
+CUST-1026,Daniel Rossi,daniel.rossi85@mail.com,Canada
+CUST-1203,Daniel Saleh,daniel.saleh58@mail.com,Saudi Arabia
+CUST-1041,Daniel Saleh,daniel.saleh59@mail.com,United States
+CUST-1120,Emma Youssef,emma.youssef30@mail.com,United Arab Emirates
+CUST-1168,Lucas Martin,lucas.martin21@mail.com,India
+CUST-1184,Leo Youssef,leo.youssef54@mail.com,Spain
+CUST-1024,Ahmed Brown,ahmed.brown6@mail.com,France
+CUST-1101,Aisha Wilson,aisha.wilson74@mail.com,Saudi Arabia
+CUST-1192,Mona Hassan,mona.hassan44@mail.com,United Kingdom
+CUST-1278,Omar Ibrahim,omar.ibrahim9@mail.com,Germany
+CUST-1185,Omar Farouk,omar.farouk34@mail.com,Australia
+CUST-1038,Sara Rossi,sara.rossi98@mail.com,France
+CUST-1145,Ahmed Tanaka,ahmed.tanaka9@mail.com,France
+CUST-1176,Ahmed Kim,ahmed.kim81@mail.com,Australia
+CUST-1279,Layla Rossi,layla.rossi40@mail.com,United Kingdom
+CUST-1033,Omar Lopez,omar.lopez39@mail.com,Germany
+CUST-1165,Omar Tanaka,omar.tanaka10@mail.com,Spain
+CUST-1149,Layla Garcia,layla.garcia39@mail.com,Egypt
+CUST-1016,Mateo Tanaka,mateo.tanaka8@mail.com,Canada
+CUST-1155,Omar Rossi,omar.rossi14@mail.com,Saudi Arabia
+CUST-1193,Emma Khan,emma.khan89@mail.com,France
+CUST-1081,Chen Farouk,chen.farouk82@mail.com,Japan
+CUST-1001,Lucas Saleh,lucas.saleh38@mail.com,Saudi Arabia
+CUST-1239,Emma Wilson,emma.wilson49@mail.com,United Arab Emirates
+CUST-1084,Nour Martin,nour.martin69@mail.com,Japan
+CUST-1091,Lucas Smith,lucas.smith68@mail.com,United Kingdom
+CUST-1093,Emma Ibrahim,emma.ibrahim16@mail.com,France
+CUST-1131,Fatima Khan,fatima.khan39@mail.com,United Arab Emirates
+CUST-1227,Daniel Hassan,daniel.hassan6@mail.com,United States
+CUST-1106,Sara Lopez,sara.lopez98@mail.com,Australia
+CUST-1287,Layla Garcia,layla.garcia91@mail.com,Egypt
+CUST-1102,Yuki Muller,yuki.muller19@mail.com,United Arab Emirates
+CUST-1012,Ahmed Wilson,ahmed.wilson61@mail.com,India
+CUST-1247,Leo Nasser,leo.nasser40@mail.com,United Kingdom
+CUST-1288,Lucas Youssef,lucas.youssef21@mail.com,France
+CUST-1212,Daniel Khan,daniel.khan2@mail.com,United States
+CUST-1154,Mona Lopez,mona.lopez10@mail.com,Japan
+CUST-1008,Layla Khan,layla.khan38@mail.com,Germany
+CUST-1216,Liam Martin,liam.martin84@mail.com,Australia
+CUST-1204,Fatima Nasser,fatima.nasser62@mail.com,India
+CUST-1129,Lucas Smith,lucas.smith7@mail.com,Saudi Arabia
+CUST-1257,Noah Lopez,noah.lopez5@mail.com,United Kingdom
+CUST-1265,Hana Garcia,hana.garcia32@mail.com,United Kingdom
+CUST-1300,Liam Mansour,liam.mansour80@mail.com,United Kingdom
+CUST-1104,Daniel Lopez,daniel.lopez23@mail.com,Saudi Arabia
+CUST-1282,Sara Hassan,sara.hassan64@mail.com,Spain
+CUST-1297,Fatima Farouk,fatima.farouk82@mail.com,Australia
+CUST-1090,Yuki Garcia,yuki.garcia61@mail.com,Egypt
+CUST-1034,Liam Martin,liam.martin33@mail.com,France
+CUST-1053,Liam Dubois,liam.dubois77@mail.com,Japan
+CUST-1252,Rania Hassan,rania.hassan95@mail.com,Spain
+CUST-1044,Chen Hassan,chen.hassan61@mail.com,United Kingdom
+CUST-1095,Hana Hassan,hana.hassan37@mail.com,India

@@ -1,0 +1,21 @@
+StoreID,StoreName,Region
+ST-001,OmniSphere London Flagship,Europe
+ST-002,OmniSphere Paris Central,Europe
+ST-003,OmniSphere Berlin Mitte,Europe
+ST-004,OmniSphere Madrid Gran Via,Europe
+ST-005,OmniSphere Milan Duomo,Europe
+ST-006,OmniSphere New York Fifth Ave,North America
+ST-007,OmniSphere Toronto Eaton,
+ST-008,OmniSphere Chicago Loop,North America
+ST-009,OmniSphere Los Angeles Grove,North America
+ST-010,OmniSphere Mexico City Polanco,North America
+ST-011,OmniSphere Dubai Mall,Middle East & Africa
+ST-012,OmniSphere Cairo Festival City,Middle East & Africa
+ST-013,OmniSphere Riyadh Park,
+ST-014,OmniSphere Cape Town Waterfront,Middle East & Africa
+ST-015,OmniSphere Casablanca Marina,Middle East & Africa
+ST-016,OmniSphere Singapore Orchard,Asia Pacific
+ST-017,OmniSphere Tokyo Ginza,Asia Pacific
+ST-018,OmniSphere Sydney Pitt Street,
+ST-019,OmniSphere Mumbai Bandra,Asia Pacific
+ST-020,OmniSphere Seoul Gangnam,Asia Pacific

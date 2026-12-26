@@ -1,0 +1,16 @@
+{
+  "name": "OmniSphere Dark Navy",
+  "dataColors": ["#4E8FD0", "#D9A441", "#3FAF9F", "#D9705F", "#8FAF8A", "#D6B981", "#6F93B5", "#C47A5A"],
+  "background": "#151E33",
+  "foreground": "#E8F1F2",
+  "tableAccent": "#3FAF9F",
+  "visualStyles": {
+    "page": {"*": {
+      "background": [{"color": {"solid": {"color": "#0A1020"}}, "transparency": 0}],
+      "outspace": [{"color": {"solid": {"color": "#0A1020"}}}]
+    }},
+    "*": {"*": {
+      "background": [{"show": true, "color": {"solid": {"color": "#151E33"}}, "transparency": 0}]
+    }}
+  }
+}

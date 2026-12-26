@@ -1,0 +1,33 @@
+ProductID,ProductName_SKU,Category,ListPrice
+P001,Wireless Mouse-WM001,Accessories,89.94
+P002,Mechanical Keyboard-MK002,Accessories,47.30
+P003,USB C Hub-UCH003,Accessories,34.12
+P004,Laptop Stand-LS004,Accessories,60.14
+P005,Webcam HD-WH005,Accessories,136.39
+P006,Mouse Pad XL-MPX006,Accessories,39.26
+P007,Laptop Sleeve-LS007,Accessories,14.72
+P008,Portable SSD 1TB-PS008,Accessories,51.42
+P009,Noise Cancelling Headphones-NCH009,Audio,264.18
+P010,Bluetooth Speaker-BS010,Audio,93.47
+P011,Wireless Earbuds-WE011,Audio,252.05
+P012,Studio Microphone-SM012,Audio,119.92
+P013,Soundbar Compact-SC013,Audio,90.43
+P014,Gaming Headset-GH014,Audio,98.44
+P015,Ultrabook 14-U015,Computers,805.95
+P016,Gaming Laptop 16-GL016,Computers,759.24
+P017,Mini Desktop PC-MDP017,Computers,1308.21
+P018,Chromebook 11-C018,Computers,1837.53
+P019,Workstation Tower-WT019,Computers,463.91
+P020,Tablet 10 Pro-TP020,Computers,514.17
+P021,Convertible Laptop 13-CL021,Computers,343.14
+P022,Monitor 24 FHD-MF022,Displays,697.86
+P023,Monitor 27 QHD-MQ023,Displays,611.46
+P024,Monitor 32 4K-M024,Displays,671.17
+P025,Portable Monitor 15-PM025,Displays,465.65
+P026,Curved Monitor 34-CM026,Displays,299.32
+P027,WiFi 6 Router-WR027,Networking,184.48
+P028,Mesh WiFi Kit-MWK028,Networking,53.06
+P029,Network Switch 8 Port-NSP029,Networking,224.87
+P030,Powerline Adapter-PA030,Networking,157.03
+P031,USB WiFi Adapter-UWA031,Networking,47.23
+P032,Range Extender-RE032,Networking,282.74
